@@ -58,4 +58,4 @@ login-signup-form/
 ## Live site
 
 <!-- Add your GitHub Pages link here after deploying -->
-Live: https://manishbisht24.github.io/login-signup-form/
+Live: https://manishbisht24.github.io/Login-Signup-Form/
